@@ -1,0 +1,5 @@
+/target/
+*.pdb
+*.log
+*.tmp
+assets/icon_256.png
